@@ -74,7 +74,7 @@ def lesson_05_tools():
 
     agent = Agent("models/llama-3-8b-instruct.gguf")
 
-    tool_call = agent.request_tool("What is 42 * 7?")
+    tool_call = agent.request_tool("What is twenty - seven?")
     print(f"Tool request: {tool_call}")
 
     if tool_call:
@@ -198,15 +198,15 @@ def main():
     
     try:
         # Comment out lessons you want to skip
-        lesson_01_basic_chat()
-        lesson_02_with_role()
-        lesson_03_structured()
-        lesson_04_decisions()
-        lesson_05_tools()
-        lesson_06_agent_loop()
-        lesson_07_memory()
-        lesson_08_planning()
-        lesson_09_atomic_actions()
+        #lesson_01_basic_chat()
+        # lesson_02_with_role()
+        # lesson_03_structured()
+        # lesson_04_decisions()
+        # lesson_05_tools()
+        # lesson_06_agent_loop()
+        # lesson_07_memory()
+        # lesson_08_planning()
+        # lesson_09_atomic_actions()
         lesson_10_aot()
         
         print("\n" + "="*50)
@@ -219,6 +219,7 @@ def main():
         print("1. Downloaded a GGUF model")
         print("2. Placed it in the models/ directory")
         print("3. Updated the model path in this script")
+
     except Exception as e:
         print(f"\n❌ Unexpected error: {e}")
 

@@ -162,6 +162,8 @@ Response (JSON only):"""
         Returns:
             The chosen action or None if decision failed
         """
+        print("Starting decision...", flush=True)
+        print(f"Choices: {choices}", flush=True)
         options = "\n".join(f"- {choice}" for choice in choices)
         
         prompt = f"""{self.system_prompt}
@@ -229,7 +231,7 @@ User request: {user_input}
 
 Response (JSON only):"""
         
-        for attempt in range(3):
+        for attempt in range(2):
             response = self.llm.generate(prompt, temperature=0.0)
             parsed = extract_json_from_text(response)
             
